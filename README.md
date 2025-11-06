@@ -9,3 +9,5 @@
 - Uma taxa deve ser aplicada de R$3,50 + 3,99% a cada transação
 - Quero saber o tempo que demorou desde o começo da transação até o final
 - Os gets devem trazer os dados sensiveis formatados com asteriscos apos o 3 caractere
+
+- Para iniciar o projeto: docker compose up --build
